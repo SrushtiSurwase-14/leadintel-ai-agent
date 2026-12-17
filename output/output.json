@@ -1,0 +1,659 @@
+{
+  "run": {
+    "started_at": "2026-12-17T02:49:24+00:00",
+    "finished_at": "2026-12-17T02:53:53+00:00",
+    "duration_seconds": 269.1,
+    "domains_total": 3,
+    "succeeded": 3,
+    "partial": 0,
+    "failed": 0,
+    "settings": {
+      "llm_provider": "groq",
+      "llm_model": "openai/gpt-oss-120b",
+      "max_pages_per_domain": 10,
+      "max_content_chars": 18000,
+      "use_browser": true,
+      "respect_robots": true,
+      "search_enabled": true
+    },
+    "usage_summary": {
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "domains": 3,
+      "llm_calls": 3,
+      "input_tokens": 14262,
+      "output_tokens": 3866,
+      "total_tokens": 18128,
+      "estimated_cost_usd": 0.005039,
+      "usage_available_for_all": true,
+      "note": "Cost is an estimate from list prices; None means unavailable (no usage data or unknown model price)."
+    }
+  },
+  "results": [
+    {
+      "company_name": "Postman",
+      "domain": "postman.com",
+      "company_overview": "Postman provides an API platform that enables developers to design, test, mock, monitor, and distribute APIs. It serves over 50 million developers and 500,000 organizations worldwide.",
+      "industry": "API Management",
+      "products_and_services": [
+        "Postman API Platform",
+        "Postman CLI",
+        "Postman Plugins",
+        "Postman Skills",
+        "API client",
+        "API design tools",
+        "API documentation",
+        "API collaboration workspaces",
+        "API distribution",
+        "API testing",
+        "API mocking",
+        "API monitoring",
+        "Performance testing",
+        "CI integration",
+        "API governance"
+      ],
+      "target_audience": [
+        "Developers building APIs",
+        "Engineering teams building connected software",
+        "Enterprises managing the API lifecycle"
+      ],
+      "customer_segments": [
+        "Enterprises",
+        "Developers",
+        "Mid-market companies"
+      ],
+      "intended_users": [
+        "Software developers",
+        "API engineers",
+        "QA engineers",
+        "Product managers",
+        "DevOps engineers",
+        "Security engineers"
+      ],
+      "problems_solved": [
+        "Simplify the API lifecycle",
+        "Provide context, simulation, and verification for APIs",
+        "Reduce guesswork about API behavior",
+        "Enable API governance and security",
+        "Automate monitoring and performance testing"
+      ],
+      "ideal_customer_profile": "Organizations that need to develop, test, and manage APIs at scale, including large enterprises and development teams seeking collaboration, governance, and automation.",
+      "contact_information": {
+        "emails": [
+          "info@postman.com",
+          "help@postman.com",
+          "info-jp@postman.com"
+        ],
+        "generic_emails": [
+          "info@postman.com",
+          "info-jp@postman.com"
+        ],
+        "sales_emails": [],
+        "support_emails": [
+          "help@postman.com"
+        ],
+        "other_emails": [],
+        "contact_pages": [
+          "https://www.postman.com/company/contact-sales",
+          "https://www.postman.com/company/contact-us"
+        ]
+      },
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+          "linkedin_source": "website",
+          "source_url": "https://www.postman.com/company/press-media/"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "CTO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+          "linkedin_source": "website",
+          "source_url": "https://www.postman.com/company/press-media/"
+        }
+      ],
+      "company_linkedin_url": "https://www.linkedin.com/company/postman-platform",
+      "confidence_score": 0.93,
+      "confidence_explanation": "Key facts such as company name, overview, industry, product list, target audience, and leadership are directly stated on the homepage, product, and press pages. Email addresses are taken from the contact pages. No LinkedIn URL is provided for Ankit Sobti, and some optional fields (e.g., detailed customer segments) are inferred from available statements, leading to a moderate confidence level. [Blended score: 50% model self-assessment (0.85) + 50% evidence completeness (1.00) computed from 10 successfully scraped page(s).]",
+      "data_availability": {
+        "company_overview": "found",
+        "target_audience": "found",
+        "emails": "found",
+        "leadership": "found",
+        "linkedin_profiles": "found"
+      },
+      "sources": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/careers/",
+        "https://www.postman.com/company/contact-us/",
+        "https://www.postman.com/company/press-media/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-sales/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/customer-stories/anonymized/",
+        "https://www.postman.com/company/careers/open-positions/",
+        "https://www.postman.com/pricing/"
+      ],
+      "scraping_status": "success",
+      "extraction_mode": "llm",
+      "errors": [],
+      "warnings": [],
+      "crawl_log": [
+        {
+          "url": "https://postman.com/",
+          "final_url": "https://www.postman.com/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "API engineering for your agents",
+          "text_chars": 5995
+        },
+        {
+          "url": "https://www.postman.com/company/careers",
+          "final_url": "https://www.postman.com/company/careers/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Careers | Postman",
+          "text_chars": 5453
+        },
+        {
+          "url": "https://www.postman.com/company/contact-us",
+          "final_url": "https://www.postman.com/company/contact-us/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Contact Us | Postman",
+          "text_chars": 1051
+        },
+        {
+          "url": "https://www.postman.com/company/press-media",
+          "final_url": "https://www.postman.com/company/press-media/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Press and Media | Postman",
+          "text_chars": 3627
+        },
+        {
+          "url": "https://www.postman.com/company/about-postman",
+          "final_url": "https://www.postman.com/company/about-postman/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "About Postman",
+          "text_chars": 3874
+        },
+        {
+          "url": "https://www.postman.com/company/contact-sales",
+          "final_url": "https://www.postman.com/company/contact-sales/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Contact Our Sales Team & Get Started | Postman",
+          "text_chars": 625
+        },
+        {
+          "url": "https://www.postman.com/product",
+          "final_url": "https://www.postman.com/product/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Postman: API engineering for your agents",
+          "text_chars": 5955
+        },
+        {
+          "url": "https://www.postman.com/customer-stories/anonymized",
+          "final_url": "https://www.postman.com/customer-stories/anonymized/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Building Products Manufacturer | Postman API Platform",
+          "text_chars": 5966
+        },
+        {
+          "url": "https://www.postman.com/company/careers/open-positions",
+          "final_url": "https://www.postman.com/company/careers/open-positions/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Open Positions at Postman | Join Our Team",
+          "text_chars": 3435
+        },
+        {
+          "url": "https://www.postman.com/pricing",
+          "final_url": "https://www.postman.com/pricing/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Plans & Pricing | Postman API Platform",
+          "text_chars": 5996
+        }
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 4721,
+        "output_tokens": 1553,
+        "total_tokens": 6274,
+        "estimated_cost_usd": 0.001873,
+        "usage_available": true,
+        "estimated_context_tokens": 4554,
+        "duration_seconds": 109.88
+      },
+      "processed_at": "2026-12-17T02:51:15+00:00"
+    },
+    {
+      "company_name": "Supabase",
+      "domain": "supabase.com",
+      "company_overview": "Supabase provides a Postgres‑based development platform that includes a database, authentication, instant APIs, realtime, edge functions, storage and vector embeddings. It is designed for developers and teams building applications of any size, from hobby projects to enterprise workloads.",
+      "industry": "Backend as a Service (BaaS)",
+      "products_and_services": [
+        "Postgres Database",
+        "Authentication",
+        "Edge Functions",
+        "Storage",
+        "Realtime",
+        "Vector embeddings",
+        "Data APIs"
+      ],
+      "target_audience": [
+        "Developers building web and mobile applications",
+        "Startups scaling to millions of users",
+        "Enterprises requiring secure backend infrastructure"
+      ],
+      "customer_segments": [
+        "Startups",
+        "SMBs",
+        "Enterprises",
+        "Developers"
+      ],
+      "intended_users": [
+        "Software Developers",
+        "Product Managers",
+        "Engineering Teams",
+        "Data Engineers"
+      ],
+      "problems_solved": [
+        "Need for a managed relational database",
+        "User authentication and access control",
+        "Real‑time data synchronization",
+        "File storage and serving",
+        "Scalable backend infrastructure",
+        "Vector search and AI integration",
+        "Rapid API generation"
+      ],
+      "ideal_customer_profile": "Ideal customers are development teams that need a fully managed PostgreSQL backend with built‑in auth, realtime and storage, and want an open‑source, scalable solution that can grow from hobby projects to enterprise workloads.",
+      "contact_information": {
+        "emails": [
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "abuse@supabase.com",
+          "security@supabase.com",
+          "help-events@supabase.com"
+        ],
+        "generic_emails": [],
+        "sales_emails": [],
+        "support_emails": [
+          "help-events@supabase.com"
+        ],
+        "other_emails": [
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "abuse@supabase.com",
+          "security@supabase.com"
+        ],
+        "contact_pages": [
+          "https://supabase.com/contact/sales",
+          "https://supabase.com/support",
+          "https://supabase.com/contact-us"
+        ]
+      },
+      "leadership": [
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": "https://www.linkedin.com/in/tracy-lane-5baa7023",
+          "linkedin_source": "search",
+          "source_url": "https://supabase.com/contact-us"
+        },
+        {
+          "name": "Jakob Steinn",
+          "role": "Co-founder & Tech Lead",
+          "linkedin_url": null,
+          "linkedin_source": null,
+          "source_url": "https://supabase.com/contact/sales"
+        }
+      ],
+      "company_linkedin_url": "https://www.linkedin.com/company/supabase",
+      "confidence_score": 0.93,
+      "confidence_explanation": "The overview, products, pricing and target audience are directly described on the homepage and pricing pages. Leadership names and roles appear on the contact and sales pages. Email addresses are taken from the provided candidate list. Industry, customer segments and intended user roles are inferred from the context, so confidence is slightly lower. [Blended score: 50% model self-assessment (0.85) + 50% evidence completeness (1.00) computed from 10 successfully scraped page(s).]",
+      "data_availability": {
+        "company_overview": "found",
+        "target_audience": "found",
+        "emails": "found",
+        "leadership": "found",
+        "linkedin_profiles": "found"
+      },
+      "sources": [
+        "https://supabase.com/",
+        "https://supabase.com/company",
+        "https://supabase.com/careers",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/auth",
+        "https://supabase.com/contact/sales",
+        "https://supabase.com/support",
+        "https://forms.supabase.com/enterprise",
+        "https://supabase.com/pricing",
+        "https://supabase.com/customers"
+      ],
+      "scraping_status": "success",
+      "extraction_mode": "llm",
+      "errors": [],
+      "warnings": [],
+      "crawl_log": [
+        {
+          "url": "https://supabase.com/",
+          "final_url": "https://supabase.com/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Supabase | The Postgres Development Platform",
+          "text_chars": 5995
+        },
+        {
+          "url": "https://supabase.com/company",
+          "final_url": "https://supabase.com/company",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "One of the world's fastest-growing open source communities | Supabase",
+          "text_chars": 2149
+        },
+        {
+          "url": "https://supabase.com/careers",
+          "final_url": "https://supabase.com/careers",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Careers | Supabase",
+          "text_chars": 5981
+        },
+        {
+          "url": "https://supabase.com/contact-us",
+          "final_url": "https://supabase.com/contact-us",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Contact Us | Supabase",
+          "text_chars": 1250
+        },
+        {
+          "url": "https://supabase.com/auth",
+          "final_url": "https://supabase.com/auth",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Auth | Supabase",
+          "text_chars": 4209
+        },
+        {
+          "url": "https://supabase.com/contact/sales",
+          "final_url": "https://supabase.com/contact/sales",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Contact Sales & Request a Demo | Supabase",
+          "text_chars": 459
+        },
+        {
+          "url": "https://supabase.com/support",
+          "final_url": "https://supabase.com/support",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Help & Support | Supabase",
+          "text_chars": 589
+        },
+        {
+          "url": "https://forms.supabase.com/enterprise",
+          "final_url": "https://forms.supabase.com/enterprise",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Enterprise Contact Form",
+          "text_chars": 401
+        },
+        {
+          "url": "https://supabase.com/pricing",
+          "final_url": "https://supabase.com/pricing",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Pricing & Fees | Supabase",
+          "text_chars": 5995
+        },
+        {
+          "url": "https://supabase.com/customers",
+          "final_url": "https://supabase.com/customers",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Customer Stories | Supabase",
+          "text_chars": 3930
+        }
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 4805,
+        "output_tokens": 1201,
+        "total_tokens": 6006,
+        "estimated_cost_usd": 0.001622,
+        "usage_available": true,
+        "estimated_context_tokens": 4529,
+        "duration_seconds": 85.21
+      },
+      "processed_at": "2026-12-17T02:52:40+00:00"
+    },
+    {
+      "company_name": "Vapi",
+      "domain": "vapi.ai",
+      "company_overview": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.",
+      "industry": "Voice AI",
+      "products_and_services": [
+        "Voice AI agent platform",
+        "Vapi Scale enterprise voice infrastructure",
+        "Outbound campaign management",
+        "Dynamic variable personalization",
+        "Call queue management with Twilio",
+        "Assistants and squads",
+        "API-native integration",
+        "Support and success packages"
+      ],
+      "target_audience": [
+        "Developers building voice AI agents",
+        "Enterprise teams requiring scalable voice infrastructure"
+      ],
+      "customer_segments": [
+        "Startups",
+        "Enterprises",
+        "Large enterprises"
+      ],
+      "intended_users": [
+        "Software developers",
+        "DevOps engineers",
+        "Product managers",
+        "Customer support managers",
+        "Voice AI engineers"
+      ],
+      "problems_solved": [
+        "Qualify inbound leads with voice agents",
+        "Scale voice calls to millions with sub‑500ms latency",
+        "Personalize outbound calls using dynamic variables",
+        "Maintain conversation context across multi‑turn interactions",
+        "Handle high call volume with queue management",
+        "Ensure compliance with SOC2, HIPAA, and PCI standards",
+        "Provide reliable, enterprise‑grade voice infrastructure"
+      ],
+      "ideal_customer_profile": "Companies building voice AI agents that need enterprise‑grade scalability, low latency, and compliance, ranging from early‑stage startups to Fortune 100 enterprises.",
+      "contact_information": {
+        "emails": [
+          "support@vapi.ai"
+        ],
+        "generic_emails": [],
+        "sales_emails": [],
+        "support_emails": [
+          "support@vapi.ai"
+        ],
+        "other_emails": [],
+        "contact_pages": [
+          "https://vapi.ai/sales",
+          "https://docs.vapi.ai/support",
+          "https://docs.vapi.ai/outbound-campaigns/contact-data"
+        ]
+      },
+      "leadership": [
+        {
+          "name": "Jason Mitura",
+          "role": "VP of Software Development",
+          "linkedin_url": null,
+          "linkedin_source": null,
+          "source_url": "https://vapi.ai/"
+        }
+      ],
+      "company_linkedin_url": "https://www.linkedin.com/company/vapi-ai",
+      "confidence_score": 0.9,
+      "confidence_explanation": "Key facts such as company name, overview, product features, pricing tiers, and the quoted VP are directly stated on the site. Leadership and email are explicitly listed. Industry, audience, segments, user roles, and problems are inferred from multiple pages, giving high but not absolute certainty. [Blended score: 50% model self-assessment (0.85) + 50% evidence completeness (0.95) computed from 10 successfully scraped page(s).]",
+      "data_availability": {
+        "company_overview": "found",
+        "target_audience": "found",
+        "emails": "found",
+        "leadership": "found",
+        "linkedin_profiles": "unavailable"
+      },
+      "sources": [
+        "https://vapi.ai/",
+        "https://vapi.ai/sales",
+        "https://docs.vapi.ai/support",
+        "https://docs.vapi.ai/billing/pricing-and-success-packages",
+        "https://vapi.ai/pricing",
+        "https://docs.vapi.ai/chat/session-management",
+        "https://docs.vapi.ai/calls/call-queue-management",
+        "https://docs.vapi.ai/outbound-campaigns/contact-data",
+        "https://docs.vapi.ai/assistants/dynamic-variables",
+        "https://docs.vapi.ai/squads/examples/property-management"
+      ],
+      "scraping_status": "success",
+      "extraction_mode": "llm",
+      "errors": [],
+      "warnings": [],
+      "crawl_log": [
+        {
+          "url": "https://vapi.ai/",
+          "final_url": "https://vapi.ai/",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "text_chars": 2582
+        },
+        {
+          "url": "https://vapi.ai/sales",
+          "final_url": "https://vapi.ai/sales",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Contact Sales - VAPI",
+          "text_chars": 749
+        },
+        {
+          "url": "https://docs.vapi.ai/support",
+          "final_url": "https://docs.vapi.ai/support",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Support | Vapi",
+          "text_chars": 1976
+        },
+        {
+          "url": "https://docs.vapi.ai/billing/pricing-and-success-packages",
+          "final_url": "https://docs.vapi.ai/billing/pricing-and-success-packages",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Pricing and Success Packages | Vapi",
+          "text_chars": 4798
+        },
+        {
+          "url": "https://vapi.ai/pricing",
+          "final_url": "https://vapi.ai/pricing",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "text_chars": 4499
+        },
+        {
+          "url": "https://docs.vapi.ai/chat/session-management",
+          "final_url": "https://docs.vapi.ai/chat/session-management",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Session management | Vapi",
+          "text_chars": 5987
+        },
+        {
+          "url": "https://docs.vapi.ai/calls/call-queue-management",
+          "final_url": "https://docs.vapi.ai/calls/call-queue-management",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Call queue management with Twilio | Vapi",
+          "text_chars": 5963
+        },
+        {
+          "url": "https://docs.vapi.ai/outbound-campaigns/contact-data",
+          "final_url": "https://docs.vapi.ai/outbound-campaigns/contact-data",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Campaign contact data | Vapi",
+          "text_chars": 3215
+        },
+        {
+          "url": "https://docs.vapi.ai/assistants/dynamic-variables",
+          "final_url": "https://docs.vapi.ai/assistants/dynamic-variables",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Variables | Vapi",
+          "text_chars": 5615
+        },
+        {
+          "url": "https://docs.vapi.ai/squads/examples/property-management",
+          "final_url": "https://docs.vapi.ai/squads/examples/property-management",
+          "status_code": 200,
+          "ok": true,
+          "error": null,
+          "title": "Property management routing squad | Vapi",
+          "text_chars": 4810
+        }
+      ],
+      "usage": {
+        "model": "openai/gpt-oss-120b",
+        "calls": 1,
+        "input_tokens": 4736,
+        "output_tokens": 1112,
+        "total_tokens": 5848,
+        "estimated_cost_usd": 0.001544,
+        "usage_available": true,
+        "estimated_context_tokens": 4549,
+        "duration_seconds": 73.27
+      },
+      "processed_at": "2026-12-17T02:53:53+00:00"
+    }
+  ]
+}

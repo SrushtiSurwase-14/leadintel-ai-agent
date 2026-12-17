@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "groq",
+    "domains": 3,
+    "llm_calls": 3,
+    "input_tokens": 14262,
+    "output_tokens": 3866,
+    "total_tokens": 18128,
+    "estimated_cost_usd": 0.005039,
+    "usage_available_for_all": true,
+    "note": "Cost is an estimate from list prices; None means unavailable (no usage data or unknown model price)."
+  },
+  "per_domain": [
+    {
+      "domain": "postman.com",
+      "model": "openai/gpt-oss-120b",
+      "calls": 1,
+      "input_tokens": 4721,
+      "output_tokens": 1553,
+      "total_tokens": 6274,
+      "estimated_cost_usd": 0.001873,
+      "usage_available": true,
+      "estimated_context_tokens": 4554,
+      "duration_seconds": 109.88
+    },
+    {
+      "domain": "supabase.com",
+      "model": "openai/gpt-oss-120b",
+      "calls": 1,
+      "input_tokens": 4805,
+      "output_tokens": 1201,
+      "total_tokens": 6006,
+      "estimated_cost_usd": 0.001622,
+      "usage_available": true,
+      "estimated_context_tokens": 4529,
+      "duration_seconds": 85.21
+    },
+    {
+      "domain": "vapi.ai",
+      "model": "openai/gpt-oss-120b",
+      "calls": 1,
+      "input_tokens": 4736,
+      "output_tokens": 1112,
+      "total_tokens": 5848,
+      "estimated_cost_usd": 0.001544,
+      "usage_available": true,
+      "estimated_context_tokens": 4549,
+      "duration_seconds": 73.27
+    }
+  ]
+}
