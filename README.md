@@ -275,4 +275,4 @@ python -m pytest -q
 
 ## 👤 Author
 
-**[Your Name]** · [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-username)
+**[Srushti Surwase]** · [GitHub](https://github.com/SrushtiSurwase-14) · [LinkedIn](https://www.linkedin.com/in/srushti-surwase/)
