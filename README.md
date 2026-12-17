@@ -272,8 +272,6 @@ python -m pytest -q
 - [ ] LangGraph / Browser-Use agent loop for dynamic sites
 - [ ] Async batch queue + dashboard
 
----
-
 ## 👤 Author
 
 **[Srushti Surwase]** · [GitHub](https://github.com/SrushtiSurwase-14) · [LinkedIn](https://www.linkedin.com/in/srushti-surwase/)
