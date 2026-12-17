@@ -57,6 +57,7 @@ In sales, a fabricated email is worse than a missing one. LeadIntel AI is built 
 
 ## 🏗 Architecture
 
+
 ```mermaid
 flowchart TB
     IN["Input: domains<br/>CLI / file / API"] --> PIPE["EnrichmentPipeline<br/>semaphore + per-domain isolation"]
